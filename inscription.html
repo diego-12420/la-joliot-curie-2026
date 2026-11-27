@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription – La Course des Campus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo">COURSE<span>.</span>PROJET</a>
+      <ul>
+        <li><a href="index.html">Présentation</a></li>
+        <li><a href="evenement.html">L'événement</a></li>
+        <li><a href="programme.html">Programme</a></li>
+        <li><a href="infos.html">Infos Pratiques</a></li>
+        <li><a href="inscription.html" class="actif">Inscription</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <span class="etiquette">Rejoignez-nous</span>
+    <h1>Inscription en ligne</h1>
+    <p>Complétez ce formulaire pour réserver votre dossard pour la prochaine édition.</p>
+  </div>
+
+  <main>
+
+    <section>
+      <h2>Formulaire du participant</h2>
+      <form action="#" method="post" class="formulaire">
+        <div class="champ">
+          <label for="nom">Nom *</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+        </div>
+
+        <div class="champ">
+          <label for="prenom">Prénom *</label>
+          <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+        </div>
+
+        <div class="champ">
+          <label for="email">Adresse e-mail *</label>
+          <input type="email" id="email" name="email" placeholder="exemple@etudiant.univ.fr" required>
+        </div>
+
+        <div class="champ">
+          <label for="statut">Votre statut *</label>
+          <select id="statut" name="statut">
+            <option value="etudiant">Étudiant(e)</option>
+            <option value="personnel">Personnel / Enseignant de l'université</option>
+            <option value="externe">Participant(e) extérieur(e)</option>
+          </select>
+        </div>
+
+        <div class="champ">
+          <label for="epreuve">Choix de l'épreuve *</label>
+          <select id="epreuve" name="epreuve">
+            <option value="10km">Course principale – 10 km (Gratuit étudiants/personnels - 8€ extérieurs)</option>
+            <option value="5km">Course découverte – 5 km (Gratuit étudiants/personnels - 5 € extérieurs)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="bouton">Valider mon inscription</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 – Diego TORREALBA – Université Paris-Nanterre (M2 STAPS MELS)</p>
+  </footer>
+
+</body>
+</html>
